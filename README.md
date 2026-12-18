@@ -274,7 +274,7 @@ git clone https://github.com/Liuguang-Ji/Liuguang-Ji-XCPCTemplates.git
 
 **记录每一次思考，积累每一份成长。**
 
-如果本项目对你的算法竞赛学习有所帮助，欢迎点亮 ⭐ Star！
+如果本项目对你的算法竞赛学习有所帮助，欢迎点亮 ⭐ Star！！
 
 [GitHub 主页](https://github.com/Liuguang-Ji)
 
